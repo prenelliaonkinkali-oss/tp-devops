@@ -1,0 +1,5 @@
+Ligne 1 : version finale fusionnée de main et feature-c-test
+Ligne 2 : fonctionnement de Git
+Ligne 3 : gestion des branches
+Ligne 4 : ajout de la fonctionnalité A
+Ligne 1 : version de la branche feature-c

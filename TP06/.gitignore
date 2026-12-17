@@ -1,0 +1,13 @@
+# Fichiers sensibles
+.env
+
+# Fichiers compilés
+*.class
+target/
+
+# Fichiers temporaires
+*.bak
+
+# Configuration des IDE
+.idea/
+.vscode/
